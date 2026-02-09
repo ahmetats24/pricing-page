@@ -28,10 +28,10 @@ const plans = [
   {
     title: 'Standart',
     description: 'Tek kanalda profesyonel AI asistan deneyimi.',
-    monthlyPrice: 1499,
-    monthlyListPrice: 1999,
-    yearlyPrice: 14388,
-    yearlyListPrice: 23988,
+    monthlyPrice: 1999,
+    monthlyListPrice: 2886,
+    yearlyPrice: 24240,
+    yearlyListPrice: 34629,
     highlighted: false,
     badge: null,
     buttonText: 'Hemen Başla',
@@ -50,10 +50,10 @@ const plans = [
   {
     title: 'Profesyonel',
     description: 'Büyüyen işletmeler için çok kanallı tam donanımlı çözüm.',
-    monthlyPrice: 3999,
-    monthlyListPrice: 5999,
-    yearlyPrice: 38388,
-    yearlyListPrice: 71988,
+    monthlyPrice: 5999,
+    monthlyListPrice: 8570,
+    yearlyPrice: 71988,
+    yearlyListPrice: 102840,
     highlighted: true,
     badge: 'Önerilen Paket',
     buttonText: 'Hemen Başla',
@@ -72,10 +72,10 @@ const plans = [
   {
     title: 'Kurumsal',
     description: 'Büyük ölçekli operasyonlar için özel çözümler ve tam destek.',
-    monthlyPrice: 9999,
-    monthlyListPrice: 14999,
-    yearlyPrice: 95988,
-    yearlyListPrice: 179988,
+    monthlyPrice: 14999,
+    monthlyListPrice: 21427,
+    yearlyPrice: 179988,
+    yearlyListPrice: 257126,
     highlighted: false,
     badge: null,
     buttonText: 'Demo Talep Et',
@@ -88,16 +88,16 @@ const plans = [
       { label: 'Kampanya', value: 'Tüm Kampanyalar + Otomasyon', description: 'Otomatik kampanya senaryoları ve A/B test' },
       { label: 'Dil Desteği', value: 'Kurumsal Dil Desteği', description: 'Özel terminoloji ve marka diline uygun yanıtlar' },
       { label: 'Eğitim', value: 'Sınırsız Eğitim', description: 'İstediğiniz zaman eğitim ve destek toplantısı' },
-      { label: 'Görsel Gönderim', value: 'Sınırsız', description: 'Limitsiz ürün görseli gönderimi' },
+      { label: 'Görsel Gönderim', value: '400 Görsel/ay', description: 'Müşterilere gönderebileceğiniz ürün görseli sayısı' },
     ],
     note: 'Limitler ihtiyaca göre artırılabilir.',
   },
 ]
 
 const overage = [
-  { item: 'Ek Mesaj', price: '149 TL', unit: '1.000 mesaj', description: 'Aylık mesaj limitinizi aştığınızda' },
-  { item: 'Ek Talep', price: '4,90 TL', unit: 'talep', description: 'Sipariş/randevu limitinizi aştığınızda' },
-  { item: 'Ek Görsel', price: '0,50 TL', unit: 'görsel', description: 'Görsel gönderim limitinizi aştığınızda' },
+  { item: 'Ek Mesaj', price: '435 TL', unit: '100 mesaj', description: 'Aylık mesaj limitinizi aştığınızda' },
+  { item: 'Ek Talep', price: '220 TL', unit: '100 talep', description: 'Sipariş/randevu limitinizi aştığınızda' },
+  { item: 'Ek Görsel', price: '655 TL', unit: '100 görsel', description: 'Görsel gönderim limitinizi aştığınızda' },
 ]
 
 function PricingSection() {
